@@ -1,0 +1,25 @@
+STANDARD TEMPLATE LIBRARY
+->Containers=Sequentials,Non-Sequentials,Ordered,Unordered
+->ALGORITHM
+->ITERATORS
+->FUNCTIONS
+
+
+1.Sequentials
+-Vectors,Array,Stack,Queue,Pair
+
+2.NON-Sequentials
+types-
+i)ORDERED->Map, Multimap, Set, Multiset
+ii)Unordered->Unordered_map,unordered_set
+
+3.ALGORITHM
+UPPER_BOUND,LOWER_BOUND,SORT(COMPARATOR),MAX_ELEMENT,MIN_ELEMENT,ACCUMULATE,REVERSE,COUNT,
+FIND,NEXT_PERMUTATION,PREV_PERMUTATION
+
+ITERATORS:-POINT TO MEMORY ADDRESS OF CONTAINERS
+BEGIN(),END():SORTCUT FOREACH WITH AUTO KEYWORDS
+
+FUNCTIONS:-A CLASS THAT WRK AS A FUNCTIONS 
+
+push_back()and pop_back() is consent time
