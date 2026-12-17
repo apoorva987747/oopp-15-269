@@ -44,3 +44,13 @@ int main(){
     }
     return 0;
 }
+
+
+
+
+//class batch{
+//vector<students>s;
+//public:
+  //  void addStudent(int roll,string name,string branch,int marks){
+    //    s.push_back(students(roll,name,branch,marks));
+    //}

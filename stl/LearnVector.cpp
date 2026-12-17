@@ -47,4 +47,3 @@ int main()
 }
     
 
-//  Create a vector of pair to store 5 records of student with their marks  print the records of student with their marks in sorted order of marks.
