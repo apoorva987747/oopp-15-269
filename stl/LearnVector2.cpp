@@ -13,7 +13,7 @@ class Student{
     public:
     Student(){
         roll=0;
-        name="";
+        name="";   
         branch="";
         marks=0;
     }
